@@ -1,0 +1,105 @@
+.main{
+  position: relative;
+  background-image: url("C:/xampp/htdocs/Project/Imagecompare.webp");
+height: 400px;
+background-position: center;
+background-repeat: no-repeat;
+background-size: cover;
+width: 100%;
+padding: 0;
+margin: 0;
+}
+.compare-card{
+    border: none;
+    border-radius: 25px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    padding: 5px;
+    padding-left: 20px;
+    padding-right: 20px;
+    position: relative;
+    overflow: hidden;
+    background-color: lightgrey;
+}
+
+.compare-section{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-between;
+    gap: 5px;
+    min-height: 180px; 
+    text-align: center;
+
+
+}
+
+.card-box p{
+    font-size: 25px;
+    line-height: 1.5px;
+}
+.card-box small{
+    line-height: 0.5px;
+}
+
+
+.compare-section:before{
+    content: "";
+    height: calc(100% - 20px);
+    width: 2px;
+    background:#6c757d21;
+    position: absolute;
+    top:5%;
+    bottom: 5%;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 0;
+}
+.vs-text{
+    position: absolute;
+    background-color: #dc3545;
+    color: #fff;
+    font-weight: bold;
+    padding: 3px 10px;
+    border-radius: 50%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50% , -50%);
+    z-index: 1;
+}
+
+.card-box{
+    width: 45%;
+    text-align: center;
+}
+
+.card-box img{
+    height: 55px;
+    max-width:100%;
+}
+
+@media(max-width: 576px){
+    .compare-card{
+        flex-direction: column;
+        gap: 25px;
+        min-height: auto;
+        position: relative;
+    }
+    .compare-card:before{
+        width: 70%;
+        height: 2px;
+        left: 50%;
+        transform: translate(-50% , -50%);
+    }
+
+    .vs-text{
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50% , -50%);
+        z-index: 1;
+    }
+    .card-box{
+        width: 100%;
+    }
+}

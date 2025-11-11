@@ -1,0 +1,109 @@
+ body {
+      font-family: Arial, sans-serif;
+      background-color: #f8f9fa;
+      margin: 0;
+      padding: 0;
+    }
+
+    /* ===== Header Section with Bottom Curve Downward ===== */
+    .faq-header {
+      background-color: #c1272d;
+      color: white;
+      text-align: center;
+      padding: 100px 0 80px;
+      position: relative;
+      clip-path: ellipse(75% 100% at 50% 0%);
+      /* flipped curve downward */
+    }
+
+    .faq-header h1 {
+      font-size: 48px;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    .faq-header p {
+      font-size: 18px;
+      margin: 0;
+      margin-bottom: 40px;
+    }
+
+    /* ===== Tabs inside red background ===== */
+    .faq-tabs {
+      display: inline-block;
+      background: transparent;
+    }
+
+    .faq-tabs .nav {
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .faq-tabs .nav-link {
+      color: #fff;
+      font-weight: 500;
+      border: none;
+      border-radius: 0;
+      margin: 0 10px;
+      padding: 8px 12px;
+    }
+
+    .faq-tabs .nav-link.active {
+      color: #fff;
+      border-bottom: 2px solid #fff;
+      font-weight: bold;
+    }
+
+    .faq-tabs .nav-link:hover {
+      color: #f2f2f2;
+    }
+
+    /* ===== Accordion Section ===== */
+    .faq-section {
+      max-width: 800px;
+      margin: 0 auto 100px;
+      position: relative;
+      top: -30px; /* slightly overlap from downward curve */
+    }
+
+    .accordion-item {
+      background-color: #fff;
+      border: none;
+      border-radius: 15px;
+      margin-bottom: 20px; /* separate cards */
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      overflow: hidden;
+    }
+
+    .accordion-button {
+      font-weight: 500;
+      font-size: 17px;
+      background-color: #fff;
+      border: none;
+      box-shadow: none;
+      border-radius: 0;
+      padding: 15px 20px;
+      cursor: pointer;
+
+    }
+
+    .accordion-button:focus {
+      box-shadow: none;
+    }
+
+    .accordion-button:not(.collapsed) {
+      background-color: #f8f9fa;
+      color: #000;
+    }
+
+    .accordion-body {
+      background-color: #fff;
+      border-top: 1px solid #eee;
+      font-size: 15px;
+      color: #444;
+      padding: 15px 20px;
+    }
+    .nav-tabs .nav-link.active{
+      color:white;
+      background-color: transparent;
+    }

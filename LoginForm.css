@@ -1,0 +1,61 @@
+/* Custom CSS for the page */
+
+/* Full-screen background setup */
+.login-bg {
+    /* Car Background Image */
+    background-image: url('C:/xampp/htdocs/Project/Image/230b009cdf79456689d2c85afc0a6858158159bd.png'); /* REPLACE THIS! */
+    background-size: cover; /* Background cover image */
+    background-position: center;
+    background-repeat: no-repeat;
+    /* Viewport height, Visible in full screen  */
+    min-height: calc(100vh - 56px); /* 100vh minus the navbar height */
+}
+
+/* Login Card Styling As shown in the given image */
+.login-card {
+    background-color: rgba(255, 255, 255, 0.9); /* light white color */
+    border-radius: 10px;
+    padding: 2.5rem;
+    max-width: 400px; /* maximum width of form */
+    width: 100%;
+    margin-top: 50px; /* little bit space */
+}
+
+/* Navbar color img */
+.custom-navbar {
+    background-color: #d15f33; /* colors */
+}
+
+/* Navbar links and brand */
+.custom-navbar .nav-link,
+.custom-navbar .navbar-brand {
+    color: #fff !important;
+}
+
+/* Login button color */
+.btn-danger {
+    background-color: #dc3545; /* Bootstrap Red */
+    border-color: #dc3545;
+}
+
+/* Register link color */
+.text-danger {
+    color: #dc3545 !important;
+}
+
+/* Optional: To darken the image slightly and make the login form stand out */
+.login-bg::before {
+    content: "";
+    position: absolute;
+    top: 56px; /* Start after navbar height */
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.3); /* light and dark overlay */
+    z-index: 1;
+}
+
+.login-card {
+    position: relative;
+    z-index: 2; /* Overlay l upar dikhne k liye */
+}

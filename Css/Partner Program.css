@@ -1,0 +1,39 @@
+.card {
+    background-color: #f8f8f8;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 20px;
+    width: 600px; /* Adjust as needed */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    position: relative; /* Needed for absolute positioning of the button */
+}
+
+.form-fields {
+    margin-bottom: 70px; /* Make space for the absolutely positioned button */
+    /* Add your styles for form fields here */
+}
+
+.button-container {
+    position: absolute;
+    bottom: 20px; /* Adjust distance from the bottom of the card */
+    left: 1000px;  /* Adjust distance from the right of the card */
+}
+
+.submit-button {
+    background-color: #a7222f; /* Dark red color similar to the image */
+    color: white;
+    padding: 8px;
+    padding-left: 80px;
+    padding-right: 80px;
+    border: none;
+    border-radius: 1px;
+    font-size: 16px;
+    cursor: pointer;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.3s ease;
+}
+
+.submit-button:hover {
+    background-color: #8f1d28; /* Slightly darker on hover */
+}

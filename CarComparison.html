@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Car Comparison</title>
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+	<link rel="stylesheet" type="text/css" href="../Bootstrap/Car Comparison.css">
+</head>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<body>
+
+
+	
+<!-- Navbar -->
+	<nav class="navbar navbar-expand-lg bg-white shadow-sm sticky-top">	
+	<div class="container">
+	<!-- Logo -->
+	<a class="navbar-brand fw-bold text-danger" href="#">
+	<img src="C:\xampp\htdocs\Project\Image\logo (1).webp" alt="logo" width="100">
+	</a>
+	<!-- toggle button for mobile -->
+	<button class="navbar-toggler" type="button" adata-bs-toggle="collapse" data-bs-target="#navbarNav"> 
+	<span class="navbar-toggler-icon"></span>
+	</button>	
+	<!-- Navbar Links -->
+	<div class="collapse navbar-collapse" id="navbarNav">
+	<ul class="navbar-nav mx-auto">
+	<li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+	<li class="nav-item dropdown">
+        <a class="nav-link dropdown-toggle text-black" href="#" id="navbarDropdown"
+        role="button" data-bs-toggle="dropdown" aria-expanded="false">
+        Vehicles
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+        <li><a class="dropdown-item" href="#">CARVIND Online</a></li>
+        <li><a class="dropdown-item" href="#">The Market</a></li>
+    </ul>
+</li>
+
+
+	<li class="nav-item"><a class="nav-link active" href="#">Car Comparison</a></li>
+	<li class="nav-item"><a class="nav-link active" href="#">Partner Program</a></li>
+	<li class="nav-item"><a class="nav-link active" href="#">Special Offers</a></li>
+	<li class="nav-item"><a class="nav-link active" href="#">Finance Request</a></li>
+	<li class="nav-item dropdown">
+        <a class="nav-link dropdown-toggle text-black" href="#" id="navbarDropdown"
+        role="button" data-bs-toggle="dropdown" aria-expanded="false">
+        عربية 
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+        <li><a class="dropdown-item" href="#">English</a></li>
+        <li><a class="dropdown-item" href="#">عربية </a></li>
+    </ul>
+</li>
+
+<!-- Right Side Button -->
+	<div class="d-flex">
+	<a href="#" class="btn btn-outline-danger rounded-pill me-2">Create Ad</a>
+	<a href="#" class="btn btn-danger rounded-pill">Log In</a>
+	</div>
+	</div>
+	</div>
+	</nav>
+<div class="container-fluid p-0">
+	<img src="C:\xampp\htdocs\Project\Image\compare.webp" class="img-fluid w-100" alt="Banner">
+</div>
+<div class="container my-5">
+  <h3 class="text-center fw-bold mb-4">Select Cars To Compare</h3>
+  <div class="row text-center justify-content-center g-3">
+
+    <!-- First Car -->
+    <div class="col-md-3">
+      <h6>Select First Car</h6>
+      <div class="compare-box">
+        <button class="btn btn-outline-dark w-100">Add <i class="bi bi-plus-circle"></i></button>
+      </div>
+    </div>
+
+    <!-- Second Car -->
+    <div class="col-md-3">
+      <h6>Select Second Car</h6>
+      <div class="compare-box">
+        <button class="btn btn-outline-dark w-100">Add <i class="bi bi-plus-circle"></i></button>
+      </div>
+    </div>
+
+    <!-- Third Car -->
+    <div class="col-md-3">
+      <h6>Select Third Car</h6>
+      <div class="compare-box">
+        <button class="btn btn-outline-dark w-100">Add <i class="bi bi-plus-circle"></i></button>
+      </div>
+    </div>
+    <!-- Fourth Car -->
+    <div class="col-md-3">
+      <h6>Select Fourth Car</h6>
+      <div class="compare-box">
+        <button class="btn btn-outline-dark w-100">Add <i class="bi bi-plus-circle"></i></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Compare Button -->
+  <div class="text-center mt-4">
+    <button class="btn btn-dark compare-btn">Compare <span>&#187;&#187;</span></button>
+  </div>
+
+  <h5 class="text-center mt-4">Compare & Find The Perfect Car For You</h5>
+</div>
+
+
+    <div class="row justify-content-center">
+
+        <div class="col-6 col-sm-4 col-lg-2 p-2">
+            <div class="car-card position-relative text-center p-3">
+                <span class="vs-badge position-absolute top-0 start-0">VS</span>
+                <img src="C:\xampp\htdocs\Project\Image\69a0f70f-3976-40b7-b573-0963b53fe317.webp" class="img-fluid mb-2" alt="GEELY EMGRAND">
+                <p class="mb-0 fw-bold">GEELY</p>
+                <p class="small text-muted">EMGRAND</p>
+            </div>
+        </div>
+
+        <div class="col-6 col-sm-4 col-lg-2 p-2">
+            <div class="car-card position-relative text-center p-3">
+                <img src="C:\xampp\htdocs\Project\Image\2a01d95a-053d-4c84-b438-269ea2a18d6c.webp" class="img-fluid mb-2" alt="Changan CS85">
+                <p class="mb-0 fw-bold">Changan</p>
+                <p class="small text-muted">CS85</p>
+            </div>
+        </div>
+
+        <div class="col-6 col-sm-4 col-lg-2 p-2">
+            <div class="car-card position-relative text-center p-3">
+                <span class="vs-badge position-absolute top-0 start-50 translate-middle">VS</span>
+                <img src="path/to/geely_tugella_image.png" class="img-fluid mb-2" alt="GEELY Tugella">
+                <p class="mb-0 fw-bold">GEELY</p>
+                <p class="small text-muted">Tugella</p>
+            </div>
+        </div>
+
+        <div class="col-6 col-sm-4 col-lg-2 p-2">
+            <div class="car-card position-relative text-center p-3 selected-car">
+                <span class="vs-badge position-absolute top-0 start-50 translate-middle">VS</span>
+                <img src="path/to/nissan_new_sunny_image.png" class="img-fluid mb-2" alt="NISSAN New Sunny">
+                <p class="mb-0 fw-bold">NISSAN</p>
+                <p class="small text-muted">New Sunny</p>
+            </div>
+        </div>
+
+        <div class="col-6 col-sm-4 col-lg-2 p-2">
+            <div class="car-card text-center p-3">
+                <img src="path/to/toyota_yaris_image.png" class="img-fluid mb-2" alt="TOYOTA Yaris">
+                <p class="mb-0 fw-bold">TOYOTA</p>
+                <p class="small text-muted">Yaris0</p>
+            </div>
+        </div>
+
+    </div>
+</div>
+<!-- Bootstrap Icons -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<footer class="bg-white pt-5 pb-3 border-top">
+        <div class="container">
+            <div class="row">
+
+                <div class="col-lg-4 col-md-6 mb-5">
+                    <img src="C:\xampp\htdocs\Project\Image\logo (1).webp" alt="CARVIND" class="mb-3" style="max-width: 120px; height: auto;">
+                    
+                    <p class="text-muted small">
+                        Car App Co is a Saudi Company registered at the <br> ministry of commerce with Commercial <br> Registration No 1010766972
+                    </p>
+
+                    <div class="d-flex align-items-center my-4">
+                        <img src="C:\xampp\htdocs\Project\Image\vats.webp" alt="VAT" class="me-3" style="max-width: 60px; height: auto;">
+                        <img src="C:\xampp\htdocs\Project\Image\sbc.webp" alt="Other Logo" style="max-width: 60px; height: auto;">
+                    </div>
+
+                    <p class="small fw-bold mb-2 text-dark">Easy and Safe Payment Methods</p>
+                    <div class="d-flex">
+                        <i class="fab fa-cc-visa fa-2x me-3 text-secondary" title="Visa"></i>
+                        <i class="fa-solid fa-credit-card fa-2x me-3 text-secondary" title="Mada"></i>
+                        <i class="fa-brands fa-cc-mastercard fa-2x me-3 text-secondary" title="Mastercard"></i>
+                    </div>
+                </div>
+
+                <div class="col-lg-2 col-md-3 col-sm-6 mb-5">
+                    <h5 class="footer-heading">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="footer-link text-dark small">Home</a></li>
+                        <li><a href="#" class="footer-link text-dark small">CARVIND Online</a></li>
+                        <li><a href="#" class="footer-link text-dark small">The Market</a></li>
+                        <li><a href="#" class="footer-link text-dark small">Car Comparison</a></li>
+                        <li><a href="#" class="footer-link text-dark small">Special Offers</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-2 col-md-3 col-sm-6 mb-5">
+                    <h5 class="footer-heading">Company</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="footer-link text-dark small">About Us</a></li>
+                        <li><a href="#" class="footer-link text-dark small">Careers</a></li>
+                        <li><a href="#" class="footer-link text-dark small">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-2 col-md-6 mb-5">
+                    <h5 class="footer-heading">Legal & Support</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="footer-link text-dark small">Terms & Conditions</a></li>
+                        <li><a href="#" class="footer-link text-dark small">Privacy Policy</a></li>
+                        <li><a href="#" class="footer-link text-dark small">FAQ</a></li>
+                        <li><a href="#" class="footer-link text-dark small">Partner Program</a></li>
+                    </ul>
+                </div>
+                
+                 <div class="col-lg-2 col-md-6 mb-5">
+                    <h5 class="footer-heading">Connect with us</h5>
+                    <div class="d-flex mb-3">
+                        <a href="#" class="text-dark me-3"><i class="bi bi-linkedin text-muted"></i></a>
+                        <a href="#" class="text-dark me-3"><i class="bi bi-facebook text-muted"></i>
+                        <a href="#" class="text-dark me-3"><i class="bi bi-twitter text-muted"></i></a>
+                        <a href="#" class="text-dark"><i class="bi bi-instagram text-muted"></i></a>
+                    </div>
+                    
+                    
+                   <div class="row">
+                            <div class="col-md-6">
+                    <a href="#"><img src="C:\xampp\htdocs\Project\Image\app.webp"alt="App Store" class="img-fluid"></a>
+                </div>
+                <div class="col-md-6">
+                    <a href="#"><img src="C:\xampp\htdocs\Project\Image\play.webp" alt="Google Play" class="img-fluid"></a>
+                </div>
+</div>
+            </div>
+        
+            <div class="row">
+                <div class="col-12 text-center text-muted small py-2">
+                    &copy; **2025 CARVIND** - All rights reserved.
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

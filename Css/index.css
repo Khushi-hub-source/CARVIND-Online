@@ -1,0 +1,78 @@
+ .form-select{
+  border: 0!important;
+  background-color: transparent!important;
+ }
+ .form-label .form-select {
+    border: 0;
+    background: transparent;
+}
+ .form-select:hover{
+  border: 0;
+  background-color: transparent;
+ }
+  .margileft{
+    margin-left: 100px;
+  }
+ .neeti:hover{
+  background-color: red;
+  color: white;
+ }
+.size img{
+ height:110px;width: 100%
+}
+ .visi{
+  opacity: 0px;
+  visibility: hidden;
+ }
+ .neeti:hover .visi{
+  opacity: 1px;
+  visibility: visible;
+  color: white;
+ }
+
+ .mainclass{
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+
+
+ }
+ .mainclass.mobile-card{
+  display: flex;
+ }
+ .mainclass .bur-card{
+  
+  text-align: center;
+    margin: 24px 0 0;
+    flex: 0 0 19%;
+    box-sizing: border-box;
+
+
+ }
+
+ .mainclass .bur-card img{
+   width: 120;
+   height: 110px;
+   object-fit: con;
+ }
+ @media(max-width: 700px){
+ 
+
+ .mainclass .bur-card{
+  display: block;
+  text-align: center;
+    margin: 24px 0 0;
+    width: 90%;
+
+ }
+.mainclass .mobile-card{
+  
+  display: block;
+}
+.margileft{
+  margin-left: 0;
+ }
+.size img{
+  height: auto ;
+  width: 100%;
+}
